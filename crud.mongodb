@@ -1,0 +1,36 @@
+// db.getMongo().getDBs();
+
+use('parul');
+
+// db.employees.find(
+//     {salary: {$gte: 300000, $lte: 500000}}
+// );
+
+// db.createCollection('employees');
+
+// db.students.insertMany(
+//     [{
+//         id: 101,
+//         name: 'Jean Doe', 
+//         course: "B.tech"
+//     },
+//     {
+//         id: 102,
+//         name: 'Jane Doe', 
+//         course: "B.tech"
+//     }]
+// );
+
+db.students.updateOne(
+        {id: 102},
+        {$set: {name: "Jane Smith"}}
+    )
+    
+db.students.find();
+// db.employees.updateMany(
+//     {position: 'Software Engineer'},
+//     {$set: {salary: 600000}}
+// );
+
+
+// gt, lt, gte, lte, set, nin, inc, push, unset, rename, exists, sort, limit
